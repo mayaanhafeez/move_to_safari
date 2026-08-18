@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs / runtime noise
+*.log
+skhd_*.out.log
+skhd_*.err.log
+
+# Local overrides & secrets
+.env
+.env.*
+*.local
